@@ -8,6 +8,7 @@ Components Used
 7. USB Cable for NodeMCU
 8. Separate 5V USB Power Supply for the Servo Motor
 9. 5V USB Power Supply for the Ultrasonic Sensor
+
 Software and Libraries
 - Arduino IDE
 - Visual Studio Code
